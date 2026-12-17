@@ -1,0 +1,41 @@
+
+.staff-header {display:flex;align-items:center;padding:4px clamp(12px,3vw,40px);gap:12px;border-bottom:1px solid var(--divider);background:white}
+.workspace {display:grid;grid-template-columns:232px minmax(0,1fr);min-height:calc(100vh - 84px)}
+.workspace main {padding:clamp(16px,3vw,40px)}
+aside {background:white;border-inline-end:1px solid var(--divider);padding:24px 16px}
+aside .pill {display:none}
+aside nav a {display:flex;align-items:center;gap:12px;padding:14px;border-radius:12px;font-size:.95rem;font-weight:600;margin-bottom:6px}
+aside img {width:21px}
+aside nav a:hover,aside nav .active {background:var(--mist);color:var(--primary)}
+aside nav .active {box-shadow:inset 4px 0 var(--primary)}
+.records,.metrics>div {background:white;border:1px solid var(--divider);border-radius:16px}
+.records {overflow:auto;font-size:.875rem;line-height:1.4}
+table {width:100%;min-width:790px}
+th,td {padding:5px 14px;height:54px;text-align:start;border-bottom:1px solid var(--divider);max-width:220px}
+td .row {flex-wrap:nowrap}
+thead,.records tr:hover,.booking-row:hover {background:var(--mist)}
+.metrics {display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.metrics>div {padding:20px}
+dt {color:var(--muted)}
+dd {font-weight:700;font-size:1.6rem}
+.booking-row {display:grid;align-items:center;gap:12px;grid-template-columns:1fr 1fr 160px;padding:6px 18px;min-height:56px;border-bottom:1px solid var(--divider)}
+@media(max-width:900px){
+  .workspace {display:block}
+  aside {padding:8px 16px;border-bottom:1px solid var(--divider)}
+  aside .pill {display:inline-flex}
+  aside nav:not(.expanded){display:none}
+  .booking-row {display:flex;flex-wrap:wrap;padding:12px 16px}
+}
+.auth {width:min(460px,100% - 32px)}
+.workspace main {min-width:0}
+.staff-header {flex-wrap:wrap}
+@media(max-width:740px){
+  .records table,.records tbody {display:block;min-width:0}
+  .records thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .records tr {display:grid;padding:16px;gap:6px;border-bottom:1px solid var(--divider)}
+  .records td,.records th {display:block;height:auto;max-width:none;padding:0;border:0}
+  .records th {font-size:1.1rem}
+  .records td[data-label]::before {content:attr(data-label) " · ";color:var(--muted)}
+  .records td:nth-child(2) {font-weight:600;color:var(--primary)}
+  .records td:last-child:not(:has(button)) {display:none}
+}
