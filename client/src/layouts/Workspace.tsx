@@ -27,7 +27,7 @@ export default function Workspace({role}: {role:'admin' | 'specialist'}) {
         <nav id="staff-links" className={open ? 'expanded' : ''} onClick={() => setOpen(false)}>
           <NavLink end to={'/' + role}>Dashboard</NavLink>
           {links.map(link => <NavLink key={link} to={'/' + role + '/' + link.toLowerCase()}>{link}</NavLink>)}
-          <Link to="/">Public site ↗</Link>
+          <Link to="/">Public site ↗︎</Link>
         </nav>
       </aside>
       <main className="stack">

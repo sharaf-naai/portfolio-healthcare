@@ -10,6 +10,6 @@ export default function Footer() {
       <Link to="/admin">Admin portal</Link>
       <a href="mailto:hello@example.com">hello@example.com</a>
     </div>
-    <p className="muted text-sm mt-5">© MindCare · Demo only. Use fictional details. No real appointments or charges.</p>
+    <p className="muted text-sm mt-5">©︎ MindCare · Demo only. Use fictional details. No real appointments or charges.</p>
   </footer>
 }

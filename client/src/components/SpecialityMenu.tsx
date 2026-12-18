@@ -27,7 +27,7 @@ export default function SpecialityMenu() {
       <Link className="service" key={speciality} to={speciality ? '/specialists?specialty=' + speciality : '/specialists'}>
         <svg aria-hidden="true" viewBox="0 0 88 76" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">{illustrations[i]}</svg>
         {['Psychologists','Mental coaches','All specialists'][i]}
-        <span className="arrow" aria-hidden="true">↗</span>
+        <span className="arrow" aria-hidden="true">↗︎</span>
       </Link>)}
   </section>
 }
