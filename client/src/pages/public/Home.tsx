@@ -22,5 +22,9 @@ export default function Home() {
         {session ? 'View appointments' : 'Create account'}
       </Link>
     </section>
+    <p className="muted text-sm">
+      MindCare is a booking demo. Use fictional details only.{' '}
+      <a className="link" href="https://www.sharafnaai.dev/projects/mindcare">Read Sharaf Naai’s scheduling case study</a>
+    </p>
   </>
 }
